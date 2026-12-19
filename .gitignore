@@ -1,1 +1,4 @@
 venv/
+venv312/
+vector_db/
+__pycache__/
